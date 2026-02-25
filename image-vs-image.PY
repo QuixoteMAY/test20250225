@@ -86,3 +86,6 @@ folder_path2 = r'C:/Users/Admin/Desktop/2'
 
 # 7. 开始执行比对
 compare_folders(folder_path1, folder_path2)
+
+
+#更新了一次这个文件
